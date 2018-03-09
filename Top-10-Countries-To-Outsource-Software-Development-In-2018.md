@@ -4,6 +4,7 @@ We live in the digital age. There is a software or an app for everything. Softwa
 
 However, companies in many developed countries find that software development within their own country does not come cheap. This is where outsourcing comes into play. 
 
+
 Outsourcing has been around for a long time. Some of the key motivations behind outsourcing are the reduced cost, less time for development of software, access to talent not found in the home country etc. Here are the top 10 countries to which software development can be outsourced. 
 
 ## 1. India
