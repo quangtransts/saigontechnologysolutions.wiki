@@ -1,5 +1,3 @@
-Top 10 Countries To Outsource Software Development In 2018
-
 We live in the digital age. There is a software or an app for everything. Software development has also become a major industry, and software developer has become one of the most sought-after professions.
 
 However, companies in many developed countries find that software development within their own country does not come cheap. This is where outsourcing comes into play. 
@@ -62,6 +60,7 @@ A junior developer will cost around $34 per hour.
 With a population of 207.7 million and a literacy rate of 92.6%, Brazil is close at the heels of Argentina in becoming a popular outsourcing location. Brazil suffered one of its worst recession in 2015 and 2016. 
 
 ![](https://i.imgur.com/WjflX2I.jpg)
+
 This has reduced the cost of development vastly. With the right kind of investment, Brazil has the potential to become a nation ripe for outsourcing or software and mobile app development. 
 Even though only 3% of the population can speak English fluently, the closeness to the time zome of US works to its advantage. 
 A junior developer will cost around $41 per hour. 
